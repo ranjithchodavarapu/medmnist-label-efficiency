@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/
+results*/
+figures/
+tables/
+paper_figures/
+paper_tables/
+test_images/
+*.log
+*.pt
+*.npz
+.ipynb_checkpoints/
